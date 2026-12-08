@@ -73,7 +73,7 @@ Të gjitha ndryshimet bëhen mbi peshat e lidhjeve:
 
 Pas ekzekutimit të ri në Kaggle, numrat e rrugës dhe të skenarëve finalë mund të dalin pak ndryshe sepse OpenStreetMap përditësohet. Numrat në notebook janë ata të ekzekutimit të fundit.
 
-Koha e ekzekutimit në milisekonda nuk ra: në këtë implementim në Python, çdo vlerësim i heuristikës ALT kushton O(k). A* me ALT doli rreth 1.3–2 herë më i ngadalshëm se Dijkstra në eksperimentin me 30 çifte dhe rreth 2–4 herë në rrugën Prishtinë–Pejë (shiko Checkpoint 13 dhe 17), edhe pse zgjeron shumë më pak nyje. Nyjet e zgjeruara dhe koha janë dy kritere të ndryshme, dhe kohët ndryshojnë nga ekzekutimi në ekzekutim.
+Koha e ekzekutimit në milisekonda nuk ra: në këtë implementim në Python, çdo vlerësim i heuristikës ALT kushton O(k). A* me ALT doli rreth 1.2–1.4 herë më i ngadalshëm se Dijkstra në eksperimentin me 30 çifte dhe rreth 2–4 herë në rrugën Prishtinë–Pejë (shiko Checkpoint 13 dhe 17), edhe pse zgjeron shumë më pak nyje. Nyjet e zgjeruara dhe koha janë dy kritere të ndryshme, dhe kohët ndryshojnë nga ekzekutimi në ekzekutim.
 
 ## 6. Kompleksiteti
 
